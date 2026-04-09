@@ -1,0 +1,214 @@
+/* ===== BODY ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efe6;
+    color: #4b3f2f;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ===== ELEMENT SELECTOR ===== */
+p {
+    font-size: 18px;
+    color: #4b3f2f;
+}
+
+/* ===== CLASS SELECTOR ===== */
+.priority-class {
+    color: blue;
+}
+
+/* ===== ID SELECTOR ===== */
+#priority-text {
+    color: green;
+}
+
+/* ===== HEADER ===== */
+#main-header {
+    background-color: #6f8f72;
+    text-align: center;
+    padding: 25px;
+    color: white;
+}
+
+.subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+/* ===== NAVIGATION ===== */
+.nav-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.nav-list li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-list a:hover {
+    background-color: #d9c7a2;
+    color: #4b3f2f;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 30px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fffaf3;
+    border: 2px solid #b7a58a;
+    border-radius: 12px;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-family: Georgia, serif;
+    color: #5c6f52;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* ===== IMAGES ===== */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* ===== TEXT ALIGNMENT ===== */
+.left-text {
+    text-align: left;
+}
+
+.right-text {
+    text-align: right;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.justify-text {
+    text-align: justify;
+}
+
+/* ===== PROFILE CARD ===== */
+.profile-card {
+    width: 280px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fdfaf6;
+    border: 3px solid #b7a58a;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+#featured-card {
+    background-color: #f8f1e7;
+}
+
+.profile-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.card-text {
+    font-size: 16px;
+}
+
+/* HOVER EFFECT (IMPORTANT) */
+.profile-card:hover {
+    background-color: #e8f0e3;
+    border-color: #6f8f72;
+    transform: scale(1.03);
+}
+
+/* ===== FONT DEMO ===== */
+.serif-text {
+    font-family: Georgia, serif;
+}
+
+.sans-text {
+    font-family: Arial, sans-serif;
+}
+
+.mono-text {
+    font-family: "Courier New", monospace;
+    background-color: #eee6d8;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ===== FORM ===== */
+form {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #fffaf3;
+    padding: 20px;
+    border: 2px solid #b7a58a;
+    border-radius: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #b7a58a;
+    border-radius: 8px;
+}
+
+input[type="submit"] {
+    background-color: #6f8f72;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #5c6f52;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #4b3f2f;
+    color: #fdfaf6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
